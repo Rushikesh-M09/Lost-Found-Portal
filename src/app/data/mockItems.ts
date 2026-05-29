@@ -1,0 +1,113 @@
+import { Item } from '../types/item';
+
+export const mockItems: Item[] = [
+  {
+    id: '1',
+    title: 'iPhone 14 Pro',
+    description: 'Black iPhone 14 Pro with a blue case. Lost near the main entrance.',
+    category: 'Electronics',
+    status: 'lost',
+    location: 'Central Park, New York',
+    date: '2026-03-18',
+    imageUrl: 'https://images.unsplash.com/photo-1741061961703-0739f3454314?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzbWFydHBob25lJTIwbW9iaWxlJTIwcGhvbmV8ZW58MXx8fHwxNzczOTg1MTUzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    contactName: 'Sarah Johnson',
+    contactEmail: 'sarah.j@email.com',
+    contactPhone: '+1 555-0123',
+    createdAt: '2026-03-18T10:30:00Z'
+  },
+  {
+    id: '2',
+    title: 'Gold Wedding Ring',
+    description: 'Gold wedding ring with diamond. Lost in the restroom area.',
+    category: 'Jewelry',
+    status: 'lost',
+    location: 'City Mall, Downtown',
+    date: '2026-03-17',
+    imageUrl: 'https://images.unsplash.com/photo-1719559746390-57f3af2794ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb2xkJTIwZGlhbW9uZCUyMHJpbmd8ZW58MXx8fHwxNzczOTk1ODAzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    contactName: 'Michael Chen',
+    contactEmail: 'mchen@email.com',
+    createdAt: '2026-03-17T14:20:00Z'
+  },
+  {
+    id: '3',
+    title: 'Car Keys with Toyota Fob',
+    description: 'Found a set of car keys with a Toyota key fob and a red keychain.',
+    category: 'Keys',
+    status: 'found',
+    location: 'Starbucks, 5th Avenue',
+    date: '2026-03-19',
+    imageUrl: 'https://images.unsplash.com/photo-1533558701576-23c65e0272fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjYXIlMjBrZXlzfGVufDF8fHx8MTc3MzkzMjU1Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    contactName: 'Emily Rodriguez',
+    contactEmail: 'emily.r@email.com',
+    contactPhone: '+1 555-0456',
+    createdAt: '2026-03-19T09:15:00Z'
+  },
+  {
+    id: '4',
+    title: 'Black Leather Wallet',
+    description: 'Found black leather wallet containing ID and credit cards.',
+    category: 'Bags & Wallets',
+    status: 'found',
+    location: 'Metro Station, Line 2',
+    date: '2026-03-19',
+    imageUrl: 'https://images.unsplash.com/photo-1601592996763-f05c9c80a7f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsZWF0aGVyJTIwd2FsbGV0fGVufDF8fHx8MTc3Mzk4ODA3MXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    contactName: 'David Park',
+    contactEmail: 'dpark@email.com',
+    createdAt: '2026-03-19T16:45:00Z'
+  },
+  {
+    id: '5',
+    title: 'Blue Backpack',
+    description: 'Blue Jansport backpack with laptop inside. Lost on bus route 42.',
+    category: 'Bags & Wallets',
+    status: 'lost',
+    location: 'Bus Route 42',
+    date: '2026-03-16',
+    imageUrl: 'https://images.unsplash.com/photo-1728034261590-f18afc37bc75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxibHVlJTIwYmFja3BhY2t8ZW58MXx8fHwxNzczOTUwMTU1fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    contactName: 'Jessica Martinez',
+    contactEmail: 'jmartinez@email.com',
+    contactPhone: '+1 555-0789',
+    createdAt: '2026-03-16T08:30:00Z'
+  },
+  {
+    id: '6',
+    title: 'Brown Tabby Cat',
+    description: 'Found friendly brown tabby cat with green collar. No tags.',
+    category: 'Pets',
+    status: 'found',
+    location: 'Oak Street Park',
+    date: '2026-03-20',
+    imageUrl: 'https://images.unsplash.com/photo-1589872267076-a0859175685b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0YWJieSUyMGNhdHxlbnwxfHx8fDE3NzM4ODE1NzB8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    contactName: 'Amanda Wilson',
+    contactEmail: 'awilson@email.com',
+    contactPhone: '+1 555-0321',
+    createdAt: '2026-03-20T07:00:00Z'
+  },
+  {
+    id: '7',
+    title: 'Passport',
+    description: 'Lost US passport during my commute. Desperate to find it!',
+    category: 'Documents',
+    status: 'lost',
+    location: 'Train Station Plaza',
+    date: '2026-03-15',
+    imageUrl: 'https://images.unsplash.com/photo-1613244470042-e69e8ccb303a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwYXNzcG9ydCUyMGRvY3VtZW50fGVufDF8fHx8MTc3Mzk5NTgwNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    contactName: 'Robert Thompson',
+    contactEmail: 'rthompson@email.com',
+    contactPhone: '+1 555-0654',
+    createdAt: '2026-03-15T18:20:00Z'
+  },
+  {
+    id: '8',
+    title: 'Nike Running Shoes',
+    description: 'Found pair of Nike running shoes, size 10, left on park bench.',
+    category: 'Sports Equipment',
+    status: 'found',
+    location: 'Riverside Park',
+    date: '2026-03-18',
+    imageUrl: 'https://images.unsplash.com/photo-1739132268718-53d64165d29a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxydW5uaW5nJTIwc2hvZXMlMjBzbmVha2Vyc3xlbnwxfHx8fDE3NzM5MDc3Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
+    contactName: 'Lisa Anderson',
+    contactEmail: 'landerson@email.com',
+    createdAt: '2026-03-18T17:30:00Z'
+  }
+];

@@ -1,0 +1,61 @@
+import { useState } from 'react';
+import { useItems } from '../context/ItemsContext';
+import { ItemCard } from '../components/ItemCard';
+import { ItemFilters } from '../components/ItemFilters';
+
+export function FoundItems() {
+  const { items, loading } = useItems();
+  const [searchQuery, setSearchQuery] = useState('');
+  const [selectedCategory, setSelectedCategory] = useState('all');
+
+  const foundItems = items.filter((item) => item.status === 'found');
+  
+  const filteredItems = foundItems.filter((item) => {
+    const matchesSearch = item.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                         item.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                         item.location.toLowerCase().includes(searchQuery.toLowerCase());
+    const matchesCategory = selectedCategory === 'all' || item.category === selectedCategory;
+    return matchesSearch && matchesCategory;
+  });
+
+  return (
+    <div className="min-h-screen bg-gray-50 py-8">
+      <div className="container mx-auto px-4">
+        <div className="mb-8">
+          <h1 className="text-4xl mb-2">Found Items</h1>
+          <p className="text-gray-600">
+            Browse items that have been found. Recognize something? Reach out to claim it!
+          </p>
+        </div>
+
+        <ItemFilters
+          searchQuery={searchQuery}
+          onSearchChange={setSearchQuery}
+          selectedCategory={selectedCategory}
+          onCategoryChange={setSelectedCategory}
+        />
+
+        {loading ? (
+          <div className="text-center py-12">
+            <p className="text-gray-500 text-lg">Loading items...</p>
+          </div>
+        ) : filteredItems.length === 0 ? (
+          <div className="text-center py-12">
+            <p className="text-gray-500 text-lg">No found items matching your criteria.</p>
+          </div>
+        ) : (
+          <>
+            <div className="mb-4 text-sm text-gray-600">
+              Showing {filteredItems.length} {filteredItems.length === 1 ? 'item' : 'items'}
+            </div>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {filteredItems.map((item) => (
+                <ItemCard key={item.id} item={item} />
+              ))}
+            </div>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}
